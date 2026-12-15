@@ -408,6 +408,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 - [gargpratyush/jev-router](https://github.com/gargpratyush/jev-router). Per-turn router for Claude Code and OpenAI Codex. Simple work goes to a fast tier and hard work to a strong tier. 431 stars, JavaScript, MIT.
 - [BillionsBobby/JevRouter](https://github.com/BillionsBobby/JevRouter). Router that picks among models, subagents and tools from one candidate set. Jev answers a Choice question. Code enforces permissions. 246 stars, TypeScript, MIT.
 - [Codex Jev Router](https://github.com/suenot/codex-jev-router) by @suenot. Jev answers Choice and Noul questions about a short task summary; local code chooses a Codex subagent model and reasoning effort, with a Sol fallback when the decision is uncertain.
+- [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) by @slavabars. Self-hosted runtime answering typed Noul, Choice and Score questions behind a Jev-shaped `/v1/systemone` endpoint, with a cheap-to-strong cascade, temperature calibration, ECE/Brier tooling and conformal certificates; independent implementation, not affiliated with TypeSafe. 125 stars, Python, Apache-2.0.
 
 ### Data and search
 
