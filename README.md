@@ -435,7 +435,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 - [razorback16/openjev](https://github.com/razorback16/openjev). Open-source decision server that answers typed questions with probabilities and a confidence in tens of milliseconds. 445 stars, Python, Apache-2.0.
 - [logan-markewich/jeff](https://github.com/logan-markewich/jeff). Self-hosted stand-in for the Jev API on a 400M-parameter GLiFormer, usable with the official SDK. Less accurate on reasoning-heavy tasks. 251 stars, Python, MIT.
 - [Mapika/decider](https://github.com/Mapika/decider). Language model fine-tuned from Qwen3.5-2B that returns calibrated probabilities for typed questions in one forward pass and generates no text. 504 stars, Python, Apache-2.0.
-- [Drex](https://console.nace.ai/docs/integrations/jev-tools) by [Nace](https://nace.ai). Hosted model that answers the System One request and response contract at `https://console.nace.ai/v1/systemone` as `drex-latest`, and is listed on OpenRouter's Decisions API as `nace-ai/drex-max-v2`.
+- [Drex](https://console.nace.ai/docs/integrations/jev-tools) by [Nace](https://nace.ai). Hosted stand-in for the Jev API that answers Choice, Score and Noul questions with probabilities at `https://console.nace.ai/v1/systemone` as `drex-latest`, usable with the official SDK; it rejects Box questions. Also on OpenRouter's Decisions API as `nace-ai/drex-max-v2`. Paid hosted API, not open source.
 
 ### MCP, skills and clients
 
