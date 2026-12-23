@@ -438,6 +438,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 
 ### MCP, skills and clients
 
+- [RaulLazaro/jev-agent](https://github.com/RaulLazaro/jev-agent) by @RaulLazaro. Optional MCP/CLI/OpenCode tool for Claude Code, OpenCode, Orca, Codex, and MCP hosts that batches Jev `Noul`, `Choice`, and `Score` questions over caller-supplied state, with OpenCode Go subscription or pay-as-you-go providers, a local spend ledger, and bundled official and community skills. Open source, MIT, JavaScript.
 - [itsmostafa/typesafe-mcp](https://github.com/itsmostafa/typesafe-mcp). MCP server that lets coding agents such as Claude Code and Codex call Jev and get probabilities to branch on. 312 stars, Go, MIT.
 - [jkudish/jev-mcp](https://github.com/jkudish/jev-mcp). MCP server giving agents ten Jev judgment tools, such as verifying claims against evidence and screening content before it enters context. 384 stars, TypeScript, MIT.
 - [dbreunig/building-with-jev-skill](https://github.com/dbreunig/building-with-jev-skill). Agent skill for writing and improving Jev programs. It teaches question design and how to diagnose wrong answers. 134 stars.
