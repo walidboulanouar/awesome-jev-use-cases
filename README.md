@@ -456,6 +456,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 - [jkudish/jev-mcp](https://github.com/jkudish/jev-mcp). MCP server giving agents ten Jev judgment tools, such as verifying claims against evidence and screening content before it enters context. 384 stars, TypeScript, MIT.
 - [dbreunig/building-with-jev-skill](https://github.com/dbreunig/building-with-jev-skill). Agent skill for writing and improving Jev programs. It teaches question design and how to diagnose wrong answers. 134 stars.
 - [aaddrick/building-with-typesafe-jev](https://github.com/aaddrick/building-with-typesafe-jev). Unofficial agent skill that teaches coding agents the Jev API and when to use Choice, Score, or Noul. It links 150+ community projects sorted by how they work, with a code sketch for each. 87 stars, MIT.
+- [xenstar/second-judge](https://github.com/xenstar/second-judge) by [@xenstar](https://github.com/xenstar). MCP server that gives coding agents 12 typed judgment tools: it asks Jev Noul, Choice and Score questions typed in code to screen untrusted content, verify claims against evidence, review diffs and gate completion claims. Free and MIT-licensed, with a Node test suite that runs with `npm test`.
 
 ### More projects
 
