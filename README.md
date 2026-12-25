@@ -389,6 +389,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 - [realZachi/typesafe-adblock](https://github.com/realZachi/typesafe-adblock). Chrome extension that asks Jev whether a DOM element is an ad and removes it. A side project that needs your own key. 81 stars, JavaScript, MIT.
 - [kitze/unclutter](https://github.com/kitze/unclutter). WXT browser extension that removes page clutter using Jev, with reusable template rules. 304 stars, TypeScript, MIT.
 - [sedum-dev/sedum](https://github.com/sedum-dev/sedum) by [@devnacho](https://github.com/devnacho). Plain-English Playwright tests: in goal mode Jev answers a Choice per turn to pick the next action and its target, authored steps use a Choice to pick each step's element, and verify claims are two Noul questions (holds, contradicted). The author reports $38–$91 a month for a 20-person team's PR suite against $4,875 on a per-step platform, and 14 s vs 69 s for a 17-step checkout. TypeScript, MIT.
+- [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) by [@Finderchangchang](https://github.com/Finderchangchang). Android chat copilot: accessibility service reads the visible QQ, X, Feishu/Lark or WhatsApp chat; Jev answers Choice, Score and Noul questions on intent, danger and whether to reply with substance, then a Choice ranks three replies drafted by a separate chat model; the app fills the pick and never sends. 7,657 stars as of 2026-10-12, Kotlin, MIT.
 
 ### Coding agents and developer tools
 
