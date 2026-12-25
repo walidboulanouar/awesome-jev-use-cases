@@ -61,7 +61,7 @@ The 30 most-liked demos, ranked. Click a card to open the original post. Each ca
 - [FAQ](#faq)
 - [Start here](#start-here)
 - [Browse by area](#browse-by-area)
-- [Try Jev free right now](#try-jev-free-right-now)
+- [Try Jev: price and access](#try-jev-price-and-access)
 - [Numbers at a glance](#numbers-at-a-glance)
 - [The first week in numbers](#the-first-week-in-numbers)
 - [Most-liked demos](#most-liked-demos)
@@ -96,7 +96,7 @@ No. The word has other meanings. Search for "TypeSafe Jev" or "Jev AI model".
 Send a POST to `https://api.typesafe.ai/v1/systemone` with a bearer key. A full curl example is in [docs/api-quickstart.md](docs/api-quickstart.md).
 
 **How much does Jev cost?**
-TypeSafe lists $42 per billion input tokens, and output tokens are free. Vercel says Jev is free on AI Gateway until Sept 25. See [Reported cost and latency](#reported-cost-and-latency).
+TypeSafe lists $42 per billion input tokens, and output tokens are free. The free period on Vercel AI Gateway ended on 2026-09-25. See [Reported cost and latency](#reported-cost-and-latency).
 
 **What can I build with it?**
 Routers, classifiers, judges, guardrails, triage and game agents. The [Top 30 demos](#top-30-popular-demos) and [Browse by area](#browse-by-area) show real examples.
@@ -233,9 +233,9 @@ Every tracked demo, grouped by what it does and ranked by likes inside each grou
 - [jev-trader](https://x.com/jarrodwatts/status/2100356151468585346) by [@jarrodwatts](https://x.com/jarrodwatts), 4,913 likes.
 - [$10,000 in Jev’s hands](https://x.com/abolbuild/status/2100523868913807410) by [@abolbuild](https://x.com/abolbuild), 1,606 likes.
 
-## Try Jev free right now
+## Try Jev: price and access
 
-[Vercel Developers announced](https://x.com/vercel_dev/status/2101116818463281579) on 2026-09-19 that Jev is free on Vercel AI Gateway until Sept 25. The model page is [vercel.com/ai-gateway/models/jev](https://vercel.com/ai-gateway/models/jev). Outside that window, the price from TypeSafe is $42 per billion input tokens, and prices can change, so check before you build on it.
+[Vercel Developers announced](https://x.com/vercel_dev/status/2101116818463281579) on 2026-09-19 that Jev was free on Vercel AI Gateway until Sept 25. That offer has ended. [TypeSafe's model page](https://docs.typesafe.ai/models) lists $42 per billion input tokens, and [Vercel's model page](https://vercel.com/ai-gateway/models/jev) lists $0.04 per million and says Jev is not part of the AI Gateway free tier (both read on 2026-12-25). Prices can change, so check before you build on it.
 
 [Vercel's earlier post](https://x.com/vercel/status/2101077346203971900) says Jev was adopted faster than any other model in AI Gateway history. It reports about 13% of teams in the first day, 2x the GPT-5.6 family and 6x Fable 5.1. Those are Vercel's figures and I have not verified them. The free-window post had 2,043 likes and 552,601 views when I read it.
 
@@ -471,10 +471,9 @@ Found by searching GitHub for the model and company names on 2026-09-19. Stars a
 - [obie/ruby_decision_model](https://github.com/obie/ruby_decision_model). Ruby client for decision models such as Typesafe Jev. 51 stars, Ruby, MIT License.
 - [devagrawal09/stanley-code](https://github.com/devagrawal09/stanley-code). Bounded TypeSafe Jev workflows for coding agents. 117 stars, TypeScript, MIT License.
 - [wfzyx/von](https://github.com/wfzyx/von). The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev. 700 stars, Python, Apache License 2.0.
-- [tacticocc/Jevbridge](https://github.com/tacticocc/Jevbridge). ACP and MCP adapter that bridges TypeSafe Jev with any LLM , computer use and typed decisions alongside Codex, Claude, Grok, and OpenCode. 44 stars, TypeScript, MIT License.
+- [tacticocc/Jevbridge](https://github.com/tacticocc/Jevbridge). ACP and MCP adapter that bridges TypeSafe Jev with any LLM, computer use and typed decisions alongside Codex, Claude, Grok, and OpenCode. 44 stars, TypeScript, MIT License.
 - [kylemclaren/jevql](https://github.com/kylemclaren/jevql). Semantic SQL for Postgres, powered by Jev. A psql-style CLI adds jev(), jev_prob, jev_choice and jev_score to queries against vanilla PostgreSQL with no extension, and it also ships an MCP server and Go, TypeScript and Python SDKs. 13 stars, Go, MIT License.
 - [AboveColin/HA-Jev](https://github.com/AboveColin/HA-Jev). Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a conversation agent for Assist. 65 stars, Python, MIT License.
-- [peternguyen777/ai-icon-generator](https://github.com/peternguyen777/ai-icon-generator). WoofAI is an AI-powered micro-SaaS application allowing users to generate, share and download pet icon art. The project is built using the T3 stack (Typescript, TRPC, Tailwind), allowing end-to-end typesafe APIs and fast front-end prototyping. Under the hood, the project leverages OpenAI’s DALL-E2 and images hosted on Amazon S3. 20 stars, TypeScript.
 - [TheoOliveira/pi-jev](https://github.com/TheoOliveira/pi-jev). Semantic tool routing and typed System One decisions for the Pi coding agent using TypeSafe Jev. 51 stars, TypeScript, MIT License.
 - [dannote/jev](https://github.com/dannote/jev). TypeSafe Jev for OTP: reply to Jev from a GenServer and pattern match on its answer. 33 stars, Elixir, MIT License.
 - [phyous/tsai-sc](https://github.com/phyous/tsai-sc). TypeSafe Jev controls original StarCraft shareware through keyboard and mouse with recorded action probabilities. 26 stars, Python, MIT License.
@@ -498,16 +497,15 @@ Found by searching GitHub for the model and company names on 2026-09-19. Stars a
 - [Kevthetech143/super-jev](https://github.com/Kevthetech143/super-jev). A small, extensible decision-to-action harness for TypeSafe Jev. 13 stars, Python, MIT License.
 - [Heman10x-NGU/openJev-verdict-2.0](https://github.com/Heman10x-NGU/openJev-verdict-2.0). Calibrated 151M Non-Autoregressive Decision Engine beating TypeSafe Jev & Laya on LocalLLaMA/typed-decisions (77.10% acc, 0.0636 Brier, 0.0144 ECE). 290 stars, Python.
 - [altryne/jevify](https://github.com/altryne/jevify). An agent skill to discover TypeSafe Jev opportunities, design typed questions, and learn from recent community experiments. 34 stars, Python, MIT License.
-- [raihankhan-rk/diffjury](https://github.com/raihankhan-rk/diffjury). DiffJury , TypeSafe Jev PR risk router + code review coach. 8 stars, TypeScript.
+- [raihankhan-rk/diffjury](https://github.com/raihankhan-rk/diffjury). DiffJury, TypeSafe Jev PR risk router + code review coach. 8 stars, TypeScript.
 - [AkashPriyadarshii/jev-curate](https://github.com/AkashPriyadarshii/jev-curate). High-throughput synthetic & pretraining dataset sifter powered by TypeSafe AI Jev (api.typesafe.ai). Stream, filter, and score Parquet & JSONL datasets at 1,500+ rows/sec using System One typed decisions (Choice, Score, Noul). 77 stars, Rust, MIT License.
 - [xingwudao/OpenJev](https://github.com/xingwudao/OpenJev). OpenJev: an independent Jev-inspired System One decision API based on TypeSafe.ai concepts. Choice, score and noul primitives, local mock server, Python and TypeScript SDKs. Real inference planned; not affiliated with TypeSafe AI. 6 stars, Python.
-- [FFatTiger/new-api-plugin-typesafe](https://github.com/FFatTiger/new-api-plugin-typesafe). TypeSafe AI System One (Jev) task plugin for QuantumNous/new-api , native /v1/systemone, synchronous evaluation, token billing. 4 stars, JavaScript, Apache License 2.0.
+- [FFatTiger/new-api-plugin-typesafe](https://github.com/FFatTiger/new-api-plugin-typesafe). TypeSafe AI System One (Jev) task plugin for QuantumNous/new-api, native /v1/systemone, synchronous evaluation, token billing. 4 stars, JavaScript, Apache License 2.0.
 - [simota/tenbin](https://github.com/simota/tenbin). MCP server and agent skill for the TypeSafe AI System One API (Jev): decompose a judgment into Choice / Score / Noul questions, lint them, measure on labelled data, and put calibrated thresholds in code. 4 stars, TypeScript, MIT License.
 - [kylemclaren/jevsearch](https://github.com/kylemclaren/jevsearch). Site search that understands the question, ranked by TypeSafe's Jev model. A shadcn/ui ⌘K block shows keyword hits on the first keystroke, then one Jev request re-ranks the top 20 with a noul per page and a choice over all of them; the author reports Hit@1 of 83% against 41% for its keyword pass alone on 41 queries over the TypeSafe docs. 7 stars, TypeScript, MIT License.
 - [chrishan17/claude-jev-mod](https://github.com/chrishan17/claude-jev-mod). Typed decisions in Claude Code: adds $.jev over TypeSafe's Jev, through OpenRouter, Vercel AI Gateway, Cloudflare Workers AI, LiteLLM or the TypeSafe API. 1 stars, TypeScript, MIT License.
-- [YIZY-API/yizy-web-app](https://github.com/YIZY-API/yizy-web-app). Document and Build Typesafe JSON APIs with Instant Code Generation. Boost Development Productivity with AI. 1 stars, Svelte, GNU General Public License v3.0.
-- [JacquesGariepy/ORIGIN-CIVILIZATION](https://github.com/JacquesGariepy/ORIGIN-CIVILIZATION). AI life-and-civilization simulation: TypeSafe Jev makes every decision (typed, probabilistic, auditable); LLMs plan , OpenAI-compatible APIs, local models (Ollama, LM Studio), Claude Code, Codex. 3 stars, HTML.
-- [everyinfra/jev-radar](https://github.com/everyinfra/jev-radar). 📡 全网最全 · The world's most full tracker of the Jev (TypeSafe AI System One) ecosystem , 220+ documented cases · 108 confidence-graded entries · verified & rescanned every 3 hours · API access guide included. 29 stars.
+- [JacquesGariepy/ORIGIN-CIVILIZATION](https://github.com/JacquesGariepy/ORIGIN-CIVILIZATION). AI life-and-civilization simulation: TypeSafe Jev makes every decision (typed, probabilistic, auditable); LLMs plan, OpenAI-compatible APIs, local models (Ollama, LM Studio), Claude Code, Codex. 3 stars, HTML.
+- [everyinfra/jev-radar](https://github.com/everyinfra/jev-radar). 📡 全网最全 · The world's most full tracker of the Jev (TypeSafe AI System One) ecosystem, 220+ documented cases · 108 confidence-graded entries · verified & rescanned every 3 hours · API access guide included. 29 stars.
 - [kylemclaren/jevpdf](https://github.com/kylemclaren/jevpdf). Ask a PDF in your own words and watch the matching lines light up. pdf.js extracts each line in the browser and Jev answers one noul per line, 16 lines to a request, so highlights stream in page by page ranked by probability. 4 stars, TypeScript, MIT License.
 - [oceanByte/tsai-cli](https://github.com/oceanByte/tsai-cli). Unofficial CLI for the TypeSafe AI System One API. 0 stars, TypeScript, MIT License.
 - [xinyao27/jevonian](https://github.com/xinyao27/jevonian) by [@xinyao27](https://github.com/xinyao27). Local OpenAI, Anthropic, and Responses-compatible proxy that puts one Jev call per turn between a coding agent and its providers: it answers both the model route and the thinking level for the virtual model jevonian/auto, from session state, quota health, candidate capabilities, and cache-switch penalties. Code filters candidates by protocol, context window, effort floor, and spent quota windows before Jev is asked, a pinned model or explicit route skips Jev entirely, and every turn is logged with the serving model, the reason, real token usage, cache reads, and an estimated cost. TypeScript, AGPL-3.0-only, published to npm as jevonian.
@@ -559,8 +557,8 @@ A second GitHub search a week after the first found 507 more repositories create
 Unofficial libraries for calling the TypeSafe API from other languages.
 
 - [burnigtm/jev-mcp](https://github.com/burnigtm/jev-mcp). MCP server that puts TypeSafe Jev on the coding loop in Cursor, Codex, and any MCP client. 57 stars, TypeScript, MIT License.
-- [Tangerg/typesafe-sdk-go](https://github.com/Tangerg/typesafe-sdk-go). Go SDK for the TypeSafe AI API , typed questions in, probability distributions out. 9 stars, Go, MIT License.
-- [saibimajdi/typesafeai-dotnet-sdk](https://github.com/saibimajdi/typesafeai-dotnet-sdk). Community .NET SDK for the TypeSafe AI System One API , typed noul, choice, and score questions with structured, confidence-scored answers. Not affiliated with TypeSafe AI. 8 stars, C#, MIT License.
+- [Tangerg/typesafe-sdk-go](https://github.com/Tangerg/typesafe-sdk-go). Go SDK for the TypeSafe AI API, typed questions in, probability distributions out. 9 stars, Go, MIT License.
+- [saibimajdi/typesafeai-dotnet-sdk](https://github.com/saibimajdi/typesafeai-dotnet-sdk). Community .NET SDK for the TypeSafe AI System One API, typed noul, choice, and score questions with structured, confidence-scored answers. Not affiliated with TypeSafe AI. 8 stars, C#, MIT License.
 - [gilljon/typesafe-ai-rs](https://github.com/gilljon/typesafe-ai-rs). Independent async and blocking Rust SDK for the TypeSafe AI System One API. 6 stars, Rust, MIT License.
 - [codeitlikemiley/typesafe-sdk-rust](https://github.com/codeitlikemiley/typesafe-sdk-rust). Rust SDK for the TypeSafe AI API. 4 stars, Rust, MIT License.
 - [fgn/jevgo](https://github.com/fgn/jevgo). Go client for TypeSafe AI's System One API (Jev), with optional Langfuse instrumentation. 3 stars, Go, MIT License.
@@ -577,8 +575,8 @@ Unofficial libraries for calling the TypeSafe API from other languages.
 - [community-ports/typesafeai-sdk-rust-community](https://github.com/community-ports/typesafeai-sdk-rust-community). Community-built Rust SDK for the TypeSafe AI API (System One / Jev). A port of typesafe-sdk-python. 0 stars, Rust, MIT License.
 - [Shubham510/typesafe-go](https://github.com/Shubham510/typesafe-go). Unofficial Go SDK for TypeSafe AI's System One API (Jev). 1 stars, Go, MIT License.
 - [T-moz/typesafe-ai-dart](https://github.com/T-moz/typesafe-ai-dart). A pure Dart sdk wrapper around Typesafe AI API and JEV. 0 stars.
-- [valksor/typesafe-sdk-go](https://github.com/valksor/typesafe-sdk-go). Unofficial Go SDK for the TypeSafe AI System One API , 1:1 parity with the official JS and Python SDKs. Not affiliated with TypeSafe AI. 1 stars, Go, MIT License.
-- [valksor/typesafe-sdk-php](https://github.com/valksor/typesafe-sdk-php). Unofficial PHP SDK for the TypeSafe AI System One API , 1:1 parity with the official JS and Python SDKs. Not affiliated with TypeSafe AI. 1 stars, PHP, MIT License.
+- [valksor/typesafe-sdk-go](https://github.com/valksor/typesafe-sdk-go). Unofficial Go SDK for the TypeSafe AI System One API, 1:1 parity with the official JS and Python SDKs. Not affiliated with TypeSafe AI. 1 stars, Go, MIT License.
+- [valksor/typesafe-sdk-php](https://github.com/valksor/typesafe-sdk-php). Unofficial PHP SDK for the TypeSafe AI System One API, 1:1 parity with the official JS and Python SDKs. Not affiliated with TypeSafe AI. 1 stars, PHP, MIT License.
 
 ### Long tail
 
@@ -598,8 +596,8 @@ A second GitHub sweep on 2026-09-19 found 111 more repositories that mention Jev
 - [prismhq/jev-router](https://github.com/prismhq/jev-router). Open-source LLM router that uses TypeSafe's Jev to pick a model, on top of LiteLLM. 13 stars.
 - [Mandrilsquad1441/jev-model-router](https://github.com/Mandrilsquad1441/jev-model-router). Pick the best AI model and reasoning effort for any task in ~1s. Plugin for Claude Code, Claude Desktop and Codex, powered by TypeSafe's Jev decision model and live OpenRouter pricing. Balance intelligence, speed and cost, or choose your priority. 1 stars.
 - [TokenTrim/jev-routing-experiment](https://github.com/TokenTrim/jev-routing-experiment). Benchmarking TypeSafe's Jev decision model as a cost-efficient LLM router on RouterArena. 3 stars.
-- [rsdkrasen/hermes-jev-router](https://github.com/rsdkrasen/hermes-jev-router). TypeSafe/Jev router plugin for Hermes Agent , compact tool results, suppress duplicate tools, skip unnecessary main-model calls. 3 stars.
-- [TheEleventhAvatar/triage-bot](https://github.com/TheEleventhAvatar/triage-bot). Real-time support triage + response bot Jev routes the ticket to a specialist agent (general / account / billing / technical) and decides whether a human should take it instead , all as typed data, no text to parse. Cerebras then drafts the reply using whichever agent Jev picked. The script times both calls separately so you can see the split. 1 stars.
+- [rsdkrasen/hermes-jev-router](https://github.com/rsdkrasen/hermes-jev-router). TypeSafe/Jev router plugin for Hermes Agent, compact tool results, suppress duplicate tools, skip unnecessary main-model calls. 3 stars.
+- [TheEleventhAvatar/triage-bot](https://github.com/TheEleventhAvatar/triage-bot). Real-time support triage + response bot Jev routes the ticket to a specialist agent (general / account / billing / technical) and decides whether a human should take it instead, all as typed data, no text to parse. Cerebras then drafts the reply using whichever agent Jev picked. The script times both calls separately so you can see the split. 1 stars.
 - [vinilana/jev-gateway-bench](https://github.com/vinilana/jev-gateway-bench). Benchmark for jev-gateway: real coding agents on chess engine tasks, with Jev routing on and off. 4 stars.
 
 #### MCP servers and agent skills
@@ -607,10 +605,10 @@ A second GitHub sweep on 2026-09-19 found 111 more repositories that mention Jev
 - [arunav25/jev-mcp](https://github.com/arunav25/jev-mcp). Connect JEV to MCP clients and compare its judgments against general-purpose LLMs using shared datasets and measurable accuracy. 8 stars.
 - [harshil1712/slidepilot](https://github.com/harshil1712/slidepilot). Voice-driven semantic auto-advance for Slidev, powered by Cloudflare Agents and TypeSafe AI Jev. 5 stars.
 - [rashedInt32/jev-mcp](https://github.com/rashedInt32/jev-mcp). MCP server exposing TypeSafe Jev as typed, calibrated judgment tools: classify, score, check, batched ask. Ships as a Claude Code plugin. 8 stars.
-- [samtay32/jev-system-architect](https://github.com/samtay32/jev-system-architect). System-architecture skill for TypeSafe AI Jev/System One , find fuzzy semantic judgment and turn it into small Choice/Score/Noul primitives. 3 stars.
-- [abhishekashokvkumar/jev-mcp-dispatcher](https://github.com/abhishekashokvkumar/jev-mcp-dispatcher). Natural-language MCP tool dispatcher powered entirely by TypeSafe's Jev , no general-purpose LLM. Discovers a simple MCP server's tool signatures at runtime and uses Jev's typed primitives (Choice/Noul) to pick the right tool and extract its arguments straight out of the sentence. 4 stars.
-- [forvela/jev-agent-browser](https://github.com/forvela/jev-agent-browser). Fast, bounded browser agents powered by Jev and agent-browser , typed actions, research, classification, and safe orchestration. 13 stars.
-- [raihankhan-rk/jevarena](https://github.com/raihankhan-rk/jevarena). JevArena , two Jev agents duel in click-only browser games (Browser Use + TypeSafe Jev). 3 stars.
+- [samtay32/jev-system-architect](https://github.com/samtay32/jev-system-architect). System-architecture skill for TypeSafe AI Jev/System One, find fuzzy semantic judgment and turn it into small Choice/Score/Noul primitives. 3 stars.
+- [abhishekashokvkumar/jev-mcp-dispatcher](https://github.com/abhishekashokvkumar/jev-mcp-dispatcher). Natural-language MCP tool dispatcher powered entirely by TypeSafe's Jev, no general-purpose LLM. Discovers a simple MCP server's tool signatures at runtime and uses Jev's typed primitives (Choice/Noul) to pick the right tool and extract its arguments straight out of the sentence. 4 stars.
+- [forvela/jev-agent-browser](https://github.com/forvela/jev-agent-browser). Fast, bounded browser agents powered by Jev and agent-browser, typed actions, research, classification, and safe orchestration. 13 stars.
+- [raihankhan-rk/jevarena](https://github.com/raihankhan-rk/jevarena). JevArena, two Jev agents duel in click-only browser games (Browser Use + TypeSafe Jev). 3 stars.
 - [siddicky/omp-typesafe](https://github.com/siddicky/omp-typesafe). TypeSafe AI (Jev) adversarial reviewer and typesafe_ask tool for the omp coding agent. 2 stars.
 - [BYK/jev-mcp](https://github.com/BYK/jev-mcp). An eval-first MCP server for TypeSafe's Jev, a System One model that returns typed judgments (noul, choice, score) with probabilities instead of generated text. 3 stars.
 - [TokenTrim/jev-agent-failure-benchmark](https://github.com/TokenTrim/jev-agent-failure-benchmark). Benchmarking Jev (Typesafe.ai) against a strong LLM on the Who&When Pro agent-failure-attribution benchmark (text subset). 3 stars.
@@ -624,7 +622,7 @@ A second GitHub sweep on 2026-09-19 found 111 more repositories that mention Jev
 
 - [Heman10x-NGU/Verdict-open-jev](https://github.com/Heman10x-NGU/Verdict-open-jev). Non-autoregressive decision engine on ModernBERT (151M) with calibrated uncertainty (RLCD), TypeSafe AI Jev benchmark audit, and in-browser WebGPU playground. 104 stars.
 - [vinilana/live-jev](https://github.com/vinilana/live-jev). 2D autonomous car simulation in the browser, driven by TypeSafe's Jev decision model. 19 stars.
-- [Dimesio/typesafe-chess](https://github.com/Dimesio/typesafe-chess). FUn little experiment with Typesafe AI Jev Model playing chess against stockfish :). 2 stars.
+- [Dimesio/typesafe-chess](https://github.com/Dimesio/typesafe-chess). Fun little experiment with Typesafe AI Jev Model playing chess against stockfish :). 2 stars.
 - [tedliou/decision-model-playground](https://github.com/tedliou/decision-model-playground). A local playground for comparing Laya and Jev decision models with article recommendations. 1 stars.
 - [cwdx/1-million-emojis](https://github.com/cwdx/1-million-emojis). Shared 1000 × 1000 emoji canvas where, after each visitor stroke, Jev answers one Choice over named emoji and square pairs next to it and a Noul on whether the stroke is unfinished; live at [chriswijnia.com/lab/emoji](https://chriswijnia.com/lab/emoji). 0 stars.
 
@@ -947,7 +945,7 @@ Operations:
 
 Snapshot taken 2026-09-19. Post metrics (likes, reposts, replies) come from the posts themselves, read with yt-dlp. Follower counts come from treg. Repository stars, languages and licenses come from the GitHub API, and every repository was opened to confirm its README mentions Jev or TypeSafe. Descriptions are written from the original posts and READMEs and checked so that no number appears that the source did not contain. Metrics change by the hour, so treat them as a dated snapshot. Followers are counted today, after most of these posts went out, so the follower ratios understate how small the accounts were at the time.
 
-The two CSV files in [data](data) hold the same numbers, and [docs](docs/README.md) has one page per demo.
+The six CSV files in [data](data) hold the numbers behind the tables, the repository sweeps, the keyword research and the YouTube videos, and [docs](docs/README.md) has one page per demo.
 
 ## Contributing
 
