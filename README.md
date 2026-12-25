@@ -445,6 +445,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 - [Mapika/decider](https://github.com/Mapika/decider). Language model fine-tuned from Qwen3.5-2B that returns calibrated probabilities for typed questions in one forward pass and generates no text. 504 stars, Python, Apache-2.0.
 - [OmniJev/OneJev](https://github.com/OmniJev/OneJev). Open multimodal System One model in four sizes (0.8B to 27B): typed questions about a screenshot, photo, video or text get a calibrated probability for every option in one forward pass. 0 stars, Python, Apache-2.0.
 - [SamratDuttaOfficial/WaterSheep](https://github.com/SamratDuttaOfficial/WaterSheep). Open-weight model fine-tuned from ModernBERT-base that answers Noul, Choice, Score and multi-label questions with a probability for every option, and serves the same /v1/systemone endpoint locally so the official SDK works against it. It also runs in the browser through ONNX. 3 stars, Python, Apache-2.0.
+- [VideoJev](https://github.com/MCG-NJU/VideoJev) by [@zyuhan1999](https://github.com/zyuhan1999) and collaborators. Independent System One models for video temporal grounding and multiple-choice QA: one shared video prefix supports direct scoring of multiple queries without generating answer text.
 
 ### MCP, skills and clients
 
