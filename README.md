@@ -429,6 +429,7 @@ Repositories with a working project and a README that mentions Jev or TypeSafe. 
 - [superagents-lab/jev-search](https://github.com/superagents-lab/jev-search). Web search where Jev picks sources, time ranges and search terms, then ranks Search1API results with visible scores. No generated answers. 469 stars, TypeScript, MIT.
 - [pithings/advocaat](https://github.com/pithings/advocaat). Small type-safe client for asking questions about your data and getting typed answers in one request. 93 stars, TypeScript, MIT.
 - [Eliot5566/JEV-Paper-Radar](https://github.com/Eliot5566/JEV-Paper-Radar). Daily arXiv and bioRxiv radar: every new paper is judged against plain-English interests, one Noul per interest, and the picks are published as a page and an RSS feed from GitHub Actions. 501 papers judged in 33 seconds for $0.0196 in a measured run. [Live output](https://eliot5566.github.io/JEV-Paper-Radar/public/).
+- [jev-polyglot](https://github.com/md-augustolinhares/jev-polyglot) by @md-augustolinhares. Paired Brazilian Portuguese vs English evaluation of jev-1.16.0 on 170 generic agent-decision cases, using Choice for routing, effort and claim support and Noul for an irreversibility guard, plus a label-language crossover. The author reports native-vs-native parity (PT/PT 95.4% vs EN/EN 94.3%, McNemar p = 0.388) and publishes all cases, raw results and a bilingual README.
 
 ### Games, trading and hardware
 
